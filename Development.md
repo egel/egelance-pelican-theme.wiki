@@ -1,4 +1,4 @@
-## Development
+### Build project from the ground
 Download repository
 
     git clone --recursive https://github.com/egel/egelance-pelican-theme.git
@@ -6,7 +6,7 @@ Download repository
 
 Install mandatory software
 
-> Comend `npm install` **should work without** `sudo` !!!  If not fix this with
+> Command `npm install` **should work without** `sudo` !!!  If not fix this with
 > [this article](http://stackoverflow.com/questions/16151018/npm-throws-error-without-sudo).
 
 1. Installing node:
@@ -41,7 +41,7 @@ Install mandatory software
 > You can also link fresh build of theme to your pelican theme folder.
 >
 > To do so just:
-> 1. go througth development proces then build project with command: `grunt`
+> 1. go thorough development process then build project with command: `grunt`
 > 2. Link theme to your site:
 >     ln -s <path to egelance repository>/build <path to pelican site>/theme/egelance
 > 3. Add `THEME="theme/egelance"` to your **pelicanconf.py** file
