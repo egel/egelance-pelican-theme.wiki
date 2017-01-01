@@ -1,1 +1,6 @@
-Welcome to the egelance-pelican-theme wiki!
+
+
+-   [How to install theme from the sources?][1]
+
+
+[1]: ./Development.md
