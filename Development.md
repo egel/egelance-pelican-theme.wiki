@@ -1,9 +1,4 @@
 ### Build project from the ground
-Download repository
-
-```shell
-git clone --recursive https://github.com/egel/egelance-pelican-theme.git
-```
 
 Install mandatory software
 
@@ -39,10 +34,10 @@ Install mandatory software
 
   ```shell
   cd ~/<your projects folder>/
-  git clone git@github.com:egel/egelance-pelican-theme.git
+  git clone --recursive https://github.com/egel/egelance-pelican-theme.git
   cd egelance-pelican-theme/
-  sudo npm -g install grunt-cli bower
-  npm install
+  npm -g install gulp
+  yarn install
   gulp watch
   ```
 
