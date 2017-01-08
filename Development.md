@@ -10,9 +10,9 @@ Install mandatory software
   ```shell
   # Install via nvm
   wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.0/install.sh | bash
-  nvm install 5 # install node v5
-  nvm alias default 5
-  nvm use 5
+  nvm install 6 # at least node v5
+  nvm alias default 6
+  nvm use 6
   ```
 
 2. Install Ruby
@@ -36,6 +36,8 @@ Install mandatory software
   cd ~/<your projects folder>/
   git clone --recursive https://github.com/egel/egelance-pelican-theme.git
   cd egelance-pelican-theme/
+  ln -s $(pwd)/egelance-pelican-theme/gulp_src/gulpfile.js ./
+  ln -s $(pwd)/egelance-pelican-theme/gulp_src/build.config.js ./
   npm -g install gulp
   yarn install
   gulp watch
