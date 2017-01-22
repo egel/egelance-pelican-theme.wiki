@@ -36,11 +36,10 @@ Install mandatory software
   cd ~/<your projects folder>/
   git clone --recursive https://github.com/egel/egelance-pelican-theme.git
   cd egelance-pelican-theme/
-  ln -s $(pwd)/egelance-pelican-theme/gulp_src/gulpfile.js ./
-  ln -s $(pwd)/egelance-pelican-theme/gulp_src/build.config.js ./
-  npm -g install gulp
+  ln -s $(pwd)/gulp_src/gulpfile.js ./
+  ln -s $(pwd)/gulp_src/build.config.js ./
   yarn install
-  gulp watch
+  yarn start
   ```
 
 > You can also link fresh build of theme to your pelican theme folder.
