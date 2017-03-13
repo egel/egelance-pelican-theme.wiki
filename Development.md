@@ -45,10 +45,11 @@ Install mandatory software
 > You can also link fresh build of theme to your pelican theme folder.
 >
 > To do so just:
+>
 > 1. go thorough development process then build project with command: `grunt`
 > 2. Link theme to your site:
 >     
->     ln -s <path to egelance repository>/build <path to pelican site>/theme/egelance
+>          ln -s <path to egelance repository>/build <path to pelican site>/theme/egelance
 >     
 > 3. Add `THEME="theme/egelance"` to your **pelicanconf.py** file
 > 4. Done! It was that simple :)
