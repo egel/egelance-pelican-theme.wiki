@@ -46,7 +46,7 @@ Install mandatory software
 >
 > To do so just:
 >
-> 1. go thorough development process then build project with command: `grunt`
+> 1. go thorough development process then build project with command: `yarn start`
 > 2. Link theme to your site:
 >     
 >          ln -s <path to egelance repository>/build <path to pelican site>/theme/egelance
